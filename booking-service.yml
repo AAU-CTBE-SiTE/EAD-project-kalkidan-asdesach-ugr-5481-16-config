@@ -1,7 +1,7 @@
 server:
   port: 8083
 booking:
-  max-nights: 5
+  max-nights: 14
 management:
   endpoints:
     web:
